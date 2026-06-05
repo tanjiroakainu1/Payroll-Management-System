@@ -8,7 +8,7 @@ export default function PageHeader({ title, description, badge }: PageHeaderProp
   return (
     <div className="page-header-accent min-w-0 animate-fade-in-up">
       {badge && (
-        <span className="mb-2 inline-flex rounded-full bg-gradient-to-r from-primary-50 to-violet-50 px-3 py-1 text-xs font-bold text-primary-700 ring-1 ring-primary-200/60 shadow-sm">
+        <span className="mb-2 inline-flex rounded-full bg-gradient-to-r from-primary-50 to-accent-50 px-3 py-1 text-xs font-bold text-primary-700 ring-1 ring-primary-200/60 shadow-sm">
           {badge}
         </span>
       )}

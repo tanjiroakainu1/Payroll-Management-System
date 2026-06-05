@@ -9,7 +9,7 @@ interface AlertProps {
 const styles = {
   success: 'border-emerald-200/80 bg-gradient-to-r from-emerald-50 to-teal-50/80 text-emerald-800 shadow-sm shadow-emerald-500/5',
   error: 'border-red-200/80 bg-gradient-to-r from-red-50 to-rose-50/80 text-red-800 shadow-sm shadow-red-500/5',
-  info: 'border-primary-200/80 bg-gradient-to-r from-primary-50 to-violet-50/80 text-primary-800 shadow-sm shadow-primary-500/5',
+  info: 'border-primary-200/80 bg-gradient-to-r from-primary-50 to-accent-50/80 text-primary-800 shadow-sm shadow-primary-500/5',
 }
 
 const icons = {

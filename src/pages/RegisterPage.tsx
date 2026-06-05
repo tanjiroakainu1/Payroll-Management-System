@@ -10,12 +10,12 @@ import Card from '../components/ui/Card'
 import GlassCard from '../components/ui/GlassCard'
 import { FormField, SelectInput, TextInput } from '../components/ui/FormField'
 import type { RoleId } from '../types'
-import { CheckCircle2, UserPlus } from 'lucide-react'
+import { CheckCircle2, Rocket, UserPlus } from 'lucide-react'
 
 const registerBenefits = [
-  'Access your role-specific dashboard',
-  'Shared data across all system roles',
-  'Secure session-based authentication',
+  'Instant access to your role-specific dashboard',
+  'Shared payroll data across all five portals',
+  'Secure session with demo-ready quick login',
 ]
 
 export default function RegisterPage() {
@@ -56,15 +56,15 @@ export default function RegisterPage() {
       companyName={data.company.name}
       tagline="Create your account and access your dashboard"
     >
-      <div className="mx-auto grid max-w-4xl items-start gap-4 sm:gap-6 lg:grid-cols-5 lg:gap-8 animate-fade-in-up">
-        <Card padding="lg" variant="premium" shine gradientTop className="min-w-0 lg:col-span-3 shadow-[var(--shadow-glow-strong)]">
-          <div className="mb-6 flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-primary-500 to-violet-600 text-white shadow-lg shadow-primary-500/30">
-              <UserPlus className="h-5 w-5" />
+      <div className="mx-auto grid max-w-4xl animate-fade-in-up items-start gap-5 sm:gap-6 lg:grid-cols-5 lg:gap-8">
+        <Card padding="lg" variant="premium" shine gradientTop className="auth-card-glow min-w-0 lg:col-span-3">
+          <div className="mb-6 flex items-center gap-4">
+            <div className="auth-icon-box h-14 w-14 shrink-0">
+              <UserPlus className="h-6 w-6" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-slate-900">Create account</h1>
-              <p className="text-sm text-slate-500">Join {data.company.name}</p>
+              <h1 className="text-2xl font-extrabold text-slate-900">Join the platform</h1>
+              <p className="mt-0.5 text-sm text-slate-500">Start with {data.company.name} today</p>
             </div>
           </div>
 
@@ -92,30 +92,31 @@ export default function RegisterPage() {
                 <TextInput type="password" value={form.confirmPassword} onChange={(e) => setForm({ ...form, confirmPassword: e.target.value })} minLength={6} autoComplete="new-password" required />
               </FormField>
             </div>
-            <Button type="submit" variant="primary" className="w-full" size="lg">
+            <Button type="submit" variant="primary" className="w-full gap-2" size="lg">
+              <Rocket className="h-4 w-4" />
               Create Account
             </Button>
           </form>
 
           <p className="mt-6 text-center text-sm text-slate-600">
             Already registered?{' '}
-            <Link to="/login" className="font-bold text-primary-600 hover:text-primary-700">Sign in</Link>
+            <Link to="/login" className="font-bold text-primary-600 hover:text-accent-600">Sign in</Link>
           </p>
         </Card>
 
         <GlassCard className="min-w-0 lg:col-span-2">
-          <h2 className="text-lg font-bold text-white">What you get</h2>
-          <p className="mt-1 text-sm text-slate-400">Everything included with your account</p>
+          <h2 className="text-lg font-extrabold text-white">What you get</h2>
+          <p className="mt-1 text-sm text-emerald-100/70">Everything included with your account</p>
           <ul className="mt-6 space-y-4">
             {registerBenefits.map((item) => (
-              <li key={item} className="flex gap-3 text-sm text-slate-300">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary-400" />
+              <li key={item} className="flex gap-3 text-sm text-slate-200">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
                 {item}
               </li>
             ))}
           </ul>
-          <div className="mt-8 rounded-xl border border-white/10 bg-white/5 p-4">
-            <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Available roles</p>
+          <div className="mt-8 rounded-xl border border-emerald-400/15 bg-emerald-500/10 p-4">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-200/80">Available roles</p>
             <div className="mt-3 flex flex-wrap gap-2">
               {roles.map((role) => (
                 <span key={role.id} className={`rounded-md px-2 py-0.5 text-[10px] font-bold uppercase ${role.accentClass}`}>
@@ -123,7 +124,7 @@ export default function RegisterPage() {
                 </span>
               ))}
             </div>
-            <p className="mt-4 border-t border-white/10 pt-4 text-center text-xs text-slate-500">
+            <p className="mt-4 border-t border-emerald-400/15 pt-4 text-center text-xs text-slate-400">
               System by <span className="dev-name-gradient font-bold">{developer.name}</span>
             </p>
           </div>

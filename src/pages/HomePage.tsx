@@ -32,7 +32,7 @@ const heroFeatures = [
 ]
 
 const roleAccentRing: Record<RoleId, string> = {
-  'super-admin': 'ring-violet-400/60',
+  'super-admin': 'ring-primary-400/60',
   'hr-manager': 'ring-emerald-400/60',
   'payroll-officer': 'ring-blue-400/60',
   'department-manager': 'ring-amber-400/60',
@@ -40,7 +40,7 @@ const roleAccentRing: Record<RoleId, string> = {
 }
 
 const roleDotClass: Record<RoleId, string> = {
-  'super-admin': 'bg-violet-500',
+  'super-admin': 'bg-primary-500',
   'hr-manager': 'bg-emerald-500',
   'payroll-officer': 'bg-blue-500',
   'department-manager': 'bg-amber-500',
@@ -65,7 +65,7 @@ export default function HomePage() {
           <nav className="hidden items-center gap-1 md:flex">
             <a
               href="#how-it-works"
-              className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-slate-200/50 hover:text-slate-900"
+              className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-primary-100/60 hover:text-primary-800"
             >
               How it works
             </a>
@@ -78,20 +78,21 @@ export default function HomePage() {
       </header>
 
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-slate-800/50 bg-gradient-to-br from-slate-950 via-indigo-950 to-primary-900 text-white">
+      <section className="relative overflow-hidden border-b border-slate-800/50 bg-gradient-to-br from-[#0c1929] via-[#0f2744] to-[#064e3b] text-white">
         <div className="page-decor home-hero-grid">
           <div className="absolute inset-0 bg-auth-mesh opacity-50" />
           <div className="mesh-orb mesh-orb-1 absolute -right-20 top-16 h-96 w-96 rounded-full bg-primary-500/30" />
-          <div className="mesh-orb mesh-orb-2 absolute -left-20 bottom-0 h-80 w-80 rounded-full bg-violet-500/25" />
-          <div className="mesh-orb mesh-orb-3 absolute left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 rounded-full bg-pink-500/15" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,rgba(99,102,241,0.35),transparent_50%)]" />
+          <div className="mesh-orb mesh-orb-2 absolute -left-20 bottom-0 h-80 w-80 rounded-full bg-accent-500/25" />
+          <div className="mesh-orb mesh-orb-3 absolute left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 rounded-full bg-primary-400/20" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,rgba(37,99,235,0.35),transparent_50%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_80%,rgba(16,185,129,0.25),transparent_45%)]" />
           <div className="home-shine-bar" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-3 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="animate-fade-in-up">
-              <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 backdrop-blur-sm">
+              <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-500/10 px-3 py-1.5 backdrop-blur-sm">
                 <span className="dev-avatar flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[9px] font-black text-white">
                   {developer.initials}
                 </span>
@@ -112,9 +113,9 @@ export default function HomePage() {
                 {heroFeatures.map(({ icon: Icon, label }) => (
                   <span
                     key={label}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-200"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/15 bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-100"
                   >
-                    <Icon className="h-3.5 w-3.5 text-primary-300" />
+                    <Icon className="h-3.5 w-3.5 text-accent-300" />
                     {label}
                   </span>
                 ))}
@@ -183,7 +184,7 @@ export default function HomePage() {
                 </div>
                 <div className="mt-4 flex gap-2">
                   <div className="h-2 flex-1 overflow-hidden rounded-full bg-white/10">
-                    <div className="h-full w-4/5 rounded-full bg-gradient-to-r from-primary-500 to-violet-500" />
+                    <div className="h-full w-4/5 rounded-full bg-gradient-to-r from-primary-500 to-accent-500" />
                   </div>
                   <span className="text-[10px] font-bold text-primary-300">Payroll cycle</span>
                 </div>
@@ -224,7 +225,7 @@ export default function HomePage() {
                 <span className="home-flow-connector hidden lg:block" aria-hidden />
               )}
               <div className="flex items-center gap-3">
-                <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary-500 to-violet-600 text-base font-black text-white shadow-lg shadow-primary-600/30 transition group-hover:scale-110">
+                <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary-500 to-accent-600 text-base font-black text-white shadow-lg shadow-primary-600/30 transition group-hover:scale-110">
                   {item.step}
                 </span>
                 <ArrowRight className="h-4 w-4 text-slate-300 opacity-0 transition group-hover:opacity-100 lg:hidden" />
@@ -240,7 +241,7 @@ export default function HomePage() {
       {/* Role explorer */}
       <section
         id="role-explorer"
-        className="scroll-mt-24 border-y border-slate-300/60 bg-gradient-to-b from-[#e8ecf1] via-[#dde3eb] to-[#e8ecf1] py-14 sm:py-20"
+        className="scroll-mt-24 border-y border-primary-200/60 bg-gradient-to-b from-[#e8f4fc] via-[#e0f2ef] to-[#e8f4fc] py-14 sm:py-20"
       >
         <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
           <HomeSectionHeader
@@ -297,7 +298,7 @@ export default function HomePage() {
                   <ul className="mt-4 space-y-3">
                     {guide.responsibilities.map((item) => (
                       <li key={item} className="flex gap-2.5 text-sm text-slate-700">
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary-500" />
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" />
                         {item}
                       </li>
                     ))}
@@ -386,7 +387,7 @@ export default function HomePage() {
       </section>
 
       {/* Demo strip */}
-      <section className="border-y border-slate-300/50 bg-gradient-to-r from-primary-50 via-white to-violet-50 py-10">
+      <section className="border-y border-primary-100/80 bg-gradient-to-r from-primary-50 via-white to-accent-50 py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-3 text-center sm:flex-row sm:justify-between sm:px-6 sm:text-left lg:px-8">
           <div>
             <p className="text-xs font-bold uppercase tracking-widest text-primary-600">Try it now</p>
@@ -403,11 +404,11 @@ export default function HomePage() {
       </section>
 
       {/* CTA */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-primary-900 py-16 text-white sm:py-24">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#0c1929] via-[#0f2744] to-[#064e3b] py-16 text-white sm:py-24">
         <div className="page-decor">
           <div className="absolute inset-0 bg-auth-mesh opacity-50" />
           <div className="mesh-orb mesh-orb-3 absolute left-1/4 top-1/2 h-80 w-80 rounded-full bg-primary-500/20" />
-          <div className="mesh-orb mesh-orb-1 absolute -right-16 bottom-0 h-64 w-64 rounded-full bg-violet-500/25" />
+          <div className="mesh-orb mesh-orb-1 absolute -right-16 bottom-0 h-64 w-64 rounded-full bg-accent-500/25" />
         </div>
         <div className="relative z-10 mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">

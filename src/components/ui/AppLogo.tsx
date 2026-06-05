@@ -23,8 +23,8 @@ export default function AppLogo({
           compact ? 'h-8 w-8' : 'h-9 w-9 sm:h-10 sm:w-10'
         } ${
           light
-            ? 'bg-white/15 text-white ring-1 ring-white/25 shadow-black/10'
-            : 'bg-gradient-to-br from-primary-500 to-violet-600 text-white shadow-primary-500/30'
+            ? 'bg-gradient-to-br from-primary-500/40 to-accent-500/40 text-white ring-1 ring-emerald-400/30 shadow-black/10'
+            : 'bg-gradient-to-br from-primary-500 to-accent-600 text-white shadow-primary-500/30'
         }`}
       >
         <Wallet className={compact ? 'h-4 w-4' : 'h-4 w-4 sm:h-5 sm:w-5'} />
@@ -34,7 +34,7 @@ export default function AppLogo({
           <p
             className={`truncate font-bold uppercase tracking-wider ${
               compact ? 'text-[10px]' : 'text-[10px] sm:text-xs'
-            } ${light ? 'text-white/70' : 'text-primary-600'}`}
+            } ${light ? 'text-emerald-200/90' : 'text-primary-600'}`}
           >
             {companyName}
           </p>

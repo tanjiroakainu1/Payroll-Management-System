@@ -4,6 +4,7 @@ interface GlassCardProps {
   children: ReactNode
   className?: string
   padding?: 'sm' | 'md' | 'lg'
+  emerald?: boolean
 }
 
 const paddingMap = {
@@ -12,10 +13,12 @@ const paddingMap = {
   lg: 'p-8',
 }
 
-export default function GlassCard({ children, className = '', padding = 'lg' }: GlassCardProps) {
+export default function GlassCard({ children, className = '', padding = 'lg', emerald = true }: GlassCardProps) {
   return (
     <div
-      className={`glass-panel card-shine rounded-2xl ${paddingMap[padding]} ${className}`}
+      className={`card-shine rounded-2xl backdrop-blur-xl ${paddingMap[padding]} ${
+        emerald ? 'auth-glass-emerald' : 'glass-panel'
+      } ${className}`}
     >
       {children}
     </div>

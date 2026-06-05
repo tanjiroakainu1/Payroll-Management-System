@@ -32,7 +32,7 @@ export default function SuperAdminDashboard() {
               description={`Manage ${item.label.toLowerCase()} across the organization`}
               icon={item.icon}
               to={item.path}
-              accentClass="bg-violet-100 text-violet-700 ring-1 ring-violet-200/60"
+              accentClass="bg-primary-100 text-primary-700 ring-1 ring-primary-200/60"
             />
         ))}
       </div>

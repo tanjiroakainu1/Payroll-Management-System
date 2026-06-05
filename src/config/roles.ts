@@ -28,8 +28,8 @@ export const roles: RoleConfig[] = [
     title: 'Super Admin',
     description: 'Full system access and administration',
     basePath: '/super-admin',
-    accentClass: 'bg-violet-600 hover:bg-violet-700 text-white',
-    headerClass: 'bg-violet-700',
+    accentClass: 'bg-primary-600 hover:bg-primary-700 text-white',
+    headerClass: 'bg-primary-700',
     navItems: [
       { label: 'Dashboard', path: '/super-admin', icon: LayoutDashboard },
       { label: 'Users', path: '/super-admin/users', icon: Users },
